@@ -36,7 +36,7 @@ I focus on systems that work beyond the demo: clean backends, grounded LLM answe
 
 ## At a Glance
 
-| | |
+| Highlight | Details |
 |:--|:--|
 | **Currently** | B.E. AI & ML Engineering, BMSIT&M (2024–2028) |
 | **Strongest at** | Python, RAG pipelines, real-time computer vision, Flask/REST backends |
@@ -184,7 +184,7 @@ Progressed from Core Member to Vice President by taking ownership at each stage.
 
 ## Currently
 
-| | |
+| Focus | Details |
 |:--|:--|
 | **Building** | EduRAG academic chatbot · Agentic lending workflow · More exercise recognition for Fitphile |
 | **Learning** | RAG architectures and evaluation · Agentic multi-model LLM pipelines · Advanced pose estimation |
@@ -193,12 +193,11 @@ Progressed from Core Member to Vice President by taking ownership at each stage.
 
 ## Education & Certifications
 
-| | |
+| Program | Details |
 |:--|:--|
 | **B.E. in AI & ML Engineering** | BMS Institute of Technology & Management · 2024–2028 · CGPA **9.18** |
-| **Web Development Bootcamp** | Udemy |
+| **Full Stack Web Development Bootcamp** | Udemy |
 | **Python & SQL** | Udemy |
-| **Full Stack Web Development** | Completed |
 
 <br/>
 
