@@ -233,7 +233,9 @@ Progressed from Core Member to Vice President by taking ownership at each stage.
 
 <br/><br/>
 
-<sub>Open to ML/AI internships, backend roles, and collaborations. Reach out anytime.</sub>
+<h3>Building something with LLMs, vision, or backend systems?</h3>
+
+<p>I'm looking for an ML/AI internship where I can ship real features and learn fast.<br/>If that sounds like your team, my inbox is open.</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F2A44,100:020617&height=100&section=footer" width="100%" alt=""/>
 
