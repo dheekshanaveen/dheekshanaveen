@@ -9,6 +9,12 @@
 <a href="https://www.linkedin.com/in/dheekshanaveen/"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:dheekshanaveen12@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/dheekshanaveen?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+<!-- PORTFOLIO: replace YOUR_PORTFOLIO_URL, then delete the comment markers on the line below
+<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+-->
+<!-- RESUME: replace YOUR_RESUME_URL, then delete the comment markers on the line below
+<a href="YOUR_RESUME_URL"><img src="https://img.shields.io/badge/Resume-0F172A?style=for-the-badge&logo=readthedocs&logoColor=38BDF8" alt="Resume"/></a>
+-->
 
 </div>
 
@@ -92,6 +98,10 @@ Cooperating AI agents for multi-step workflows, served through Python, Flask, an
 
 [View repository →](https://github.com/dheekshanaveen/LLM-based-academic-chabot-with-RAG)
 
+<!-- DEMO GIF: add assets/edurag-demo.gif to the repo, then delete the comment markers
+<img src="assets/edurag-demo.gif" width="100%" alt="EduRAG answering a question demo"/>
+-->
+
 </td>
 <td width="50%" valign="top">
 
@@ -120,6 +130,10 @@ Cooperating AI agents for multi-step workflows, served through Python, Flask, an
 
 [View repository →](https://github.com/dheekshanaveen/fitphile-)
 
+<!-- DEMO GIF: add assets/fitphile-demo.gif to the repo, then delete the comment markers
+<img src="assets/fitphile-demo.gif" width="100%" alt="Fitphile live pose tracking demo"/>
+-->
+
 </td>
 <td width="50%" valign="top">
 
@@ -130,6 +144,8 @@ Cooperating AI agents for multi-step workflows, served through Python, Flask, an
 **Solution:** Monitoring, reporting, and verification (MRV) system for blue carbon ecosystems, built for Smart India Hackathon.
 
 `Environmental Tech` `Hackathon`
+
+<!-- RESULT: add your Smart India Hackathon stage or result here (internal round, finalist, winner) -->
 
 </td>
 </tr>
@@ -198,6 +214,7 @@ Progressed from Core Member to Vice President by taking ownership at each stage.
 | **B.E. in AI & ML Engineering** | BMS Institute of Technology & Management · 2024–2028 · CGPA **9.18** |
 | **Full Stack Web Development Bootcamp** | Udemy |
 | **Python & SQL** | Udemy |
+<!-- CERTIFICATION: add a row like: | **Course name** | Provider · Year | -->
 
 <br/>
 
