@@ -1,8 +1,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,55:0F2A44,100:0284C7&height=230&section=header&text=Dheeksha%20N&fontColor=F8FAFC&fontSize=56&fontAlignY=36&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Computer%20Vision%20%C2%B7%20Agentic%20AI&descColor=7DD3FC&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Dheeksha N, AI/ML Engineer"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=I+build+AI+systems+that+run+end+to+end;LLMs+%C2%B7+RAG+%C2%B7+Computer+Vision+%C2%B7+Agentic+AI;Open+to+ML%2FAI+internships+%26+backend+roles" alt="Typing tagline"/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=I+build+AI+systems+that+run+end+to+end;LLMs+%C2%B7+RAG+%C2%B7+Computer+Vision+%C2%B7+Agentic+AI;Open+to+AI%2FML+internships" alt="Typing tagline"/>
 
 <br/>
 
