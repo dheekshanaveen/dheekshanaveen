@@ -136,15 +136,13 @@ Cooperating AI agents for multi-step workflows, served through Python, Flask, an
 </td>
 <td width="50%" valign="top">
 
-### Blue Carbon MRV
-**Smart India Hackathon**
+### Autonomous REST API Testing Agent
+**API testing and reproducible reports**
 
-**Problem:** Blue carbon projects need trustworthy tracking.
-**Solution:** Monitoring, reporting, and verification (MRV) system for blue carbon ecosystems, built for Smart India Hackathon.
+**Problem:** Testing API endpoints and reproducing issues can take time.
+**Solution:** A Python tool that generates tests from OpenAPI descriptions, runs scoped requests, checks responses, and produces reports. Saved test plans can be replayed after fixes.
 
-`Environmental Tech` `Hackathon`
-
-<!-- RESULT: add your Smart India Hackathon stage or result here (internal round, finalist, winner) -->
+`Python` `REST APIs` `OpenAPI`
 
 </td>
 </tr>
