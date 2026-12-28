@@ -95,7 +95,7 @@ Cooperating AI agents for multi-step workflows, served through Python, Flask, an
 
 `Python` `LangChain` `RAG` `LLMs`
 
-[View repository →](https://github.com/dheekshanaveen/LLM-based-academic-chabot-with-RAG)
+[View repository →](https://github.com/dheekshanaveen/LLM-based-academic-chabot-with-RAG) · [Live demo →](https://edu-rag.onrender.com/)
 
 <!-- DEMO GIF: add assets/edurag-demo.gif to the repo, then delete the comment markers
 <img src="assets/edurag-demo.gif" width="100%" alt="EduRAG answering a question demo"/>
@@ -201,7 +201,7 @@ Progressed from Core Member to Vice President by taking ownership at each stage.
 
 | Focus | Details |
 |:--|:--|
-| **Building** | EduRAG academic chatbot · Agentic lending workflow · More exercise recognition for Fitphile |
+| **Building** | EduRAG academic chatbot · Autonomous API testing · Agentic lending workflow · Fitphile |
 | **Learning** | RAG architectures and evaluation · Agentic multi-model LLM pipelines · Advanced pose estimation |
 
 <br/>
