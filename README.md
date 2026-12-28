@@ -144,7 +144,7 @@ Cooperating AI agents for multi-step workflows, served through Python, Flask, an
 
 `Python` `REST APIs` `OpenAPI`
 
-[View repository →](https://github.com/dheekshanaveen/Autonomous-AI-Testing-Agent-for-REST-APIs)
+[View repository →](https://github.com/dheekshanaveen/Autonomous-REST-API-Testing-Agent)
 
 </td>
 </tr>
